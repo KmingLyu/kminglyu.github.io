@@ -1,2 +1,5 @@
 images/test_img
 old_version
+node_modules/
+dist/
+.DS_Store
