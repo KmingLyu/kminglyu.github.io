@@ -28,7 +28,7 @@ ul{padding-left:22px}
 <nav><a href="/">← kminglyu.github.io</a><span><a href="#zh">中文</a> · <a href="#en">English</a></span></nav>
 <section id="zh" lang="zh-Hant">
 <h1>Quick Translator 隱私權政策</h1>
-<p>最後更新：2026 年 12 月 4 日</p>
+<p>最後更新：2026 年 12 月 7 日</p>
 <p>Quick Translator（以下稱「本擴充功能」）是一個 Chrome 擴充功能，用來翻譯你在網頁上選取或手動輸入的文字。本政策說明本擴充功能處理哪些資料，以及這些資料會去哪裡。</p>
 <h2>我們處理的資料</h2>
 <div class="table"><table>
@@ -45,22 +45,22 @@ ul{padding-left:22px}
 <td>你選取或輸入、並要求翻譯的文字</td>
 <td>翻譯</td>
 <td>不保存；選取的文字開啟 popup 時會短暫放在瀏覽器的 session 儲存區，用完即刪除</td>
-<td>OpenAI</td>
+<td>你在設定頁選擇的翻譯服務（OpenAI、Anthropic 或 Google）</td>
 </tr>
 <tr>
 <td>你選擇的目標語言</td>
 <td>翻譯</td>
 <td>你的瀏覽器（<code>chrome.storage.local</code>）</td>
-<td>OpenAI（隨翻譯請求一起送出）</td>
+<td>你選擇的翻譯服務（隨翻譯請求一起送出）</td>
 </tr>
 <tr>
-<td>你的 OpenAI API Key</td>
-<td>向 OpenAI 驗證身分</td>
+<td>你的 API Key（OpenAI、Anthropic、Google Gemini 各一把，依你填入的為準）</td>
+<td>向對應的翻譯服務驗證身分</td>
 <td>你的瀏覽器（<code>chrome.storage.local</code>）</td>
-<td>OpenAI（只作為驗證用的 HTTP 標頭）</td>
+<td>只送給發出這把 Key 的服務（作為驗證用的 HTTP 標頭）</td>
 </tr>
 <tr>
-<td>設定：模型、介面語言、浮窗排列方式、可用模型清單</td>
+<td>設定：翻譯服務、模型、介面語言、浮窗排列方式、可用模型清單</td>
 <td>記住你的偏好</td>
 <td>你的瀏覽器（<code>chrome.storage.local</code>）</td>
 <td>不傳送</td>
@@ -76,15 +76,16 @@ ul{padding-left:22px}
 <li>不販售、出租或分享你的資料給任何人。</li>
 <li>不把資料用在翻譯以外的用途。</li>
 </ul>
-<h2>第三方：OpenAI</h2>
-<p>翻譯是透過 OpenAI API 完成的。本擴充功能會把要翻譯的文字、目標語言和你的 API Key 直接從你的瀏覽器送到 <code>api.openai.com</code>。OpenAI 如何處理這些資料，依 OpenAI 的政策而定：</p>
+<h2>第三方翻譯服務</h2>
+<p>翻譯是透過你在設定頁選擇的一家服務完成的，每次翻譯只會送到那一家。本擴充功能會把要翻譯的文字、目標語言和那家服務的 API Key 直接從你的瀏覽器送過去，這些資料如何處理依各家的政策而定：</p>
 <ul>
-<li>OpenAI 隱私權政策：https://openai.com/policies/privacy-policy</li>
-<li>OpenAI API 資料使用說明：https://openai.com/enterprise-privacy</li>
+<li>OpenAI（<code>api.openai.com</code>）：隱私權政策 <a href="https://openai.com/policies/privacy-policy">https://openai.com/policies/privacy-policy</a>；API 資料使用說明 <a href="https://openai.com/enterprise-privacy">https://openai.com/enterprise-privacy</a></li>
+<li>Anthropic Claude（<code>api.anthropic.com</code>）：隱私權政策 <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></li>
+<li>Google Gemini（<code>generativelanguage.googleapis.com</code>）：隱私權政策 <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>；Gemini API 服務條款 <a href="https://ai.google.dev/gemini-api/terms">https://ai.google.dev/gemini-api/terms</a>。使用 Gemini API 免費層時，Google 可能把送出的內容用於改進產品並由人工審閱。</li>
 </ul>
 <p>請勿用本擴充功能翻譯機密資訊、密碼或他人的個人資料。</p>
 <h2>刪除你的資料</h2>
-<p>在 <code>chrome://extensions</code> 移除本擴充功能，瀏覽器裡存放的 API Key 和所有設定都會一併刪除。你也可以到 OpenAI 帳戶後台撤銷你的 API Key。</p>
+<p>在 <code>chrome://extensions</code> 移除本擴充功能，瀏覽器裡存放的 API Key 和所有設定都會一併刪除。你也可以到各服務的帳戶後台撤銷你的 API Key。</p>
 <h2>本政策的變更</h2>
 <p>本政策若有變更，會更新這份文件並修改上方的「最後更新」日期。</p>
 <h2>聯絡方式</h2>
@@ -92,7 +93,7 @@ ul{padding-left:22px}
 </section>
 <section id="en" lang="en">
 <h1>Quick Translator Privacy Policy</h1>
-<p>Last updated: December 4, 2026</p>
+<p>Last updated: December 7, 2026</p>
 <p>Quick Translator ("the extension") is a Chrome extension that translates text you select on a web page or type in yourself. This policy explains what data the extension handles and where it goes.</p>
 <h2>Data we handle</h2>
 <div class="table"><table>
@@ -109,22 +110,22 @@ ul{padding-left:22px}
 <td>Text you select or type and ask to translate</td>
 <td>Translation</td>
 <td>Not kept. Selected text sits briefly in the browser's session storage while the popup opens, then is deleted</td>
-<td>OpenAI</td>
+<td>The translation service you chose in Settings (OpenAI, Anthropic or Google)</td>
 </tr>
 <tr>
 <td>Your chosen target language</td>
 <td>Translation</td>
 <td>Your browser (<code>chrome.storage.local</code>)</td>
-<td>OpenAI (with the translation request)</td>
+<td>The service you chose (with the translation request)</td>
 </tr>
 <tr>
-<td>Your OpenAI API key</td>
-<td>Authenticating with OpenAI</td>
+<td>Your API keys (one each for OpenAI, Anthropic and Google Gemini, whichever you enter)</td>
+<td>Authenticating with that service</td>
 <td>Your browser (<code>chrome.storage.local</code>)</td>
-<td>OpenAI (only as an authentication header)</td>
+<td>Only the service that issued the key (as an authentication header)</td>
 </tr>
 <tr>
-<td>Settings: model, interface language, panel layout, available-model list</td>
+<td>Settings: translation service, model, interface language, panel layout, available-model list</td>
 <td>Remembering your preferences</td>
 <td>Your browser (<code>chrome.storage.local</code>)</td>
 <td>Nobody</td>
@@ -140,15 +141,16 @@ ul{padding-left:22px}
 <li>We never sell, rent or share your data.</li>
 <li>We never use your data for anything other than translation.</li>
 </ul>
-<h2>Third party: OpenAI</h2>
-<p>Translations are performed by the OpenAI API. The extension sends the text to translate, the target language and your API key directly from your browser to <code>api.openai.com</code>. OpenAI handles that data under its own policies:</p>
+<h2>Third-party translation services</h2>
+<p>Translations are performed by the one service you choose in Settings, and each translation goes only to that service. The extension sends the text to translate, the target language and that service's API key directly from your browser. Each service handles that data under its own policies:</p>
 <ul>
-<li>OpenAI Privacy Policy: https://openai.com/policies/privacy-policy</li>
-<li>OpenAI API data usage: https://openai.com/enterprise-privacy</li>
+<li>OpenAI (<code>api.openai.com</code>): Privacy Policy <a href="https://openai.com/policies/privacy-policy">https://openai.com/policies/privacy-policy</a>; API data usage <a href="https://openai.com/enterprise-privacy">https://openai.com/enterprise-privacy</a></li>
+<li>Anthropic Claude (<code>api.anthropic.com</code>): Privacy Policy <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></li>
+<li>Google Gemini (<code>generativelanguage.googleapis.com</code>): Privacy Policy <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>; Gemini API Terms <a href="https://ai.google.dev/gemini-api/terms">https://ai.google.dev/gemini-api/terms</a>. On the Gemini API free tier, Google may use what you send to improve its products, and people may review it.</li>
 </ul>
 <p>Do not use the extension to translate confidential information, passwords or other people's personal data.</p>
 <h2>Deleting your data</h2>
-<p>Removing the extension at <code>chrome://extensions</code> deletes the stored API key and all settings from your browser. You can also revoke your API key in your OpenAI account.</p>
+<p>Removing the extension at <code>chrome://extensions</code> deletes the stored API keys and all settings from your browser. You can also revoke your API keys in each service's account.</p>
 <h2>Changes to this policy</h2>
 <p>If this policy changes, this document will be updated and the "Last updated" date above will change.</p>
 <h2>Contact</h2>
