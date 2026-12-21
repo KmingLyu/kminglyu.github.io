@@ -28,7 +28,7 @@ ul{padding-left:22px}
 <nav><a href="/">← kminglyu.github.io</a><span><a href="#zh">中文</a> · <a href="#en">English</a></span></nav>
 <section id="zh" lang="zh-Hant">
 <h1>Quick Translator 隱私權政策</h1>
-<p>最後更新：2026 年 12 月 14 日</p>
+<p>最後更新：2026 年 12 月 21 日</p>
 <p>Quick Translator（以下稱「本擴充功能」）是一個 Chrome 擴充功能，用來翻譯你在網頁上選取或手動輸入的文字。本政策說明本擴充功能處理哪些資料，以及這些資料會去哪裡。</p>
 <h2>我們處理的資料</h2>
 <div class="table"><table>
@@ -58,6 +58,12 @@ ul{padding-left:22px}
 <td>向對應的翻譯服務驗證身分</td>
 <td>你的瀏覽器（<code>chrome.storage.local</code>）</td>
 <td>只送給發出這把 Key 的服務（作為驗證用的 HTTP 標頭）</td>
+</tr>
+<tr>
+<td>輸出上限（每次翻譯最多產生的 token 數；留空為依原文長度自動決定）</td>
+<td>限制譯文長度與用量</td>
+<td>你的瀏覽器（<code>chrome.storage.local</code>）</td>
+<td>你選擇的翻譯服務（隨翻譯請求一起送出）</td>
 </tr>
 <tr>
 <td>設定：翻譯服務、模型、介面語言、外觀（淺色／深色／跟隨系統）、浮窗排列方式、可用模型清單</td>
@@ -95,7 +101,7 @@ ul{padding-left:22px}
 </section>
 <section id="en" lang="en">
 <h1>Quick Translator Privacy Policy</h1>
-<p>Last updated: December 14, 2026</p>
+<p>Last updated: December 21, 2026</p>
 <p>Quick Translator ("the extension") is a Chrome extension that translates text you select on a web page or type in yourself. This policy explains what data the extension handles and where it goes.</p>
 <h2>Data we handle</h2>
 <div class="table"><table>
@@ -125,6 +131,12 @@ ul{padding-left:22px}
 <td>Authenticating with that service</td>
 <td>Your browser (<code>chrome.storage.local</code>)</td>
 <td>Only the service that issued the key (as an authentication header)</td>
+</tr>
+<tr>
+<td>Output limit (the most tokens one translation may produce; empty means it follows the length of the text)</td>
+<td>Capping the length and cost of a translation</td>
+<td>Your browser (<code>chrome.storage.local</code>)</td>
+<td>The service you chose (with the translation request)</td>
 </tr>
 <tr>
 <td>Settings: translation service, model, interface language, appearance (light, dark or system), panel layout, available-model list</td>
